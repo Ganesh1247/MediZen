@@ -1,4 +1,3 @@
-[README (1).md](https://github.com/user-attachments/files/36282750/README.1.md)
 
 # MediZen
 
