@@ -97,8 +97,8 @@
 
 ### Installation & Run
 ```bash
-git clone https://github.com/Ganesh1247/MediGuide.git
-cd MediGuide
+git clone https://github.com/Ganesh1247/MediZen.git
+cd MediZen
 npm install
 ```
 
